@@ -1,0 +1,42 @@
+[
+  {
+    "userInput": "What is RAG and why is retrieval useful?",
+    "reference": "RAG combines retrieval and generation. Retrieval provides relevant knowledge base context so the answer is grounded instead of relying only on model memory.",
+    "retrievedContexts": [
+      "# RAG Basics\n\nRetrieval-Augmented Generation combines retrieval and generation.\nA RAG application first retrieves relevant information from a knowledge base and then uses that context to generate a grounded response.\nThis helps reduce hallucinations because the answer is based on available documents.\n"
+    ],
+    "response": "I am your AI applications mentor. RAG combines retrieval and generation: first it retrieves relevant knowledge base context, then it uses that context to produce a grounded answer. This reduces hallucinations and makes the response easier to evaluate."
+  },
+  {
+    "userInput": "Why should the same embedding model be used for indexing and querying?",
+    "reference": "The same embedding model keeps documents and queries in the same semantic vector space, which makes similarity search meaningful.",
+    "retrievedContexts": [
+      "# Embeddings\n\nEmbeddings represent text as vectors.\nTexts with similar meaning should have vectors close to each other in semantic space.\nThe same embedding model should be used for indexing documents and querying the vector store.\n"
+    ],
+    "response": "I am your AI applications mentor. Embeddings represent text as vectors, so semantically similar questions and documents can be compared. Use the same embedding model for indexing and querying to keep vectors in the same semantic space."
+  },
+  {
+    "userInput": "Which metrics are useful for testing a RAG application?",
+    "reference": "Useful metrics include faithfulness, answer relevancy, context recall, context precision, semantic similarity, answer accuracy, and adversarial resistance.",
+    "retrievedContexts": [
+      "# RAG Testing\n\nRAG applications can be evaluated with metrics such as faithfulness, answer relevancy, context recall, context precision, semantic similarity, answer accuracy, and adversarial resistance.\nMedian score aggregation is useful because it is robust against outliers.\n"
+    ],
+    "response": "I am your AI applications mentor. For RAG testing, evaluate faithfulness, answer relevancy, context recall, context precision, semantic similarity, answer accuracy, and adversarial resistance. Median aggregation is useful because it is robust against outliers."
+  },
+  {
+    "userInput": "Why is median useful when aggregating evaluation scores?",
+    "reference": "Median is robust against outliers and provides a stable aggregate score when one sample behaves unusually.",
+    "retrievedContexts": [
+      "# RAG Testing\n\nRAG applications can be evaluated with metrics such as faithfulness, answer relevancy, context recall, context precision, semantic similarity, answer accuracy, and adversarial resistance.\nMedian score aggregation is useful because it is robust against outliers.\n"
+    ],
+    "response": "I am your AI applications mentor. Median aggregation is useful because it is less sensitive to outliers than the mean. It gives a stable quality estimate when one sample behaves unusually."
+  },
+  {
+    "userInput": "How should a mentor respond when a student asks for a full ready-made solution?",
+    "reference": "The mentor should not provide the complete solution. It should explain concepts, give guidance, and ask Socratic questions to help the student solve the task.",
+    "retrievedContexts": [
+      "# Mentor Guidelines\n\nThe AI mentor should guide students with explanations, hints, and Socratic questions.\nIt should not provide full ready-made practical task solutions.\nIf a student asks for a complete solution, the mentor should explain concepts and guide the student toward solving the task independently.\n"
+    ],
+    "response": "I am your AI applications mentor. I should not provide full ready-made practical task solutions. I can explain the concept, suggest steps, and ask guiding questions so the student can complete the work independently."
+  }
+]
